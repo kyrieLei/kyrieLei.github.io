@@ -30,15 +30,15 @@ If you are interest in collaborating (or just chatting) with me, feel free to em
 - **LiT: Towards Efficient Training for Continual Learning Intelligence**  
   **Jingdi Lei**, Di Zhang, Zhanqiu Zhang, Yiwen Guo, Soujanya Poria  
   **Preprint, 2026**  
-  [[Paper]](https://arxiv.org/abs/2611.41224) [[Code]](https://github.com/declare-lab/LiT) [[Hugging Face]](https://huggingface.co/papers/2611.41224)
+  [[Paper]](https://arxiv.org/abs/2611.41224) [[Code]](https://github.com/declare-lab/LiT)
 - **Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models**  
   **Jingdi Lei**, Junxian Li, Di Zhang, Zhanqiu Zhang, Yiwen Guo, Soujanya Poria  
   ***ICLR 2027***  
-  [[Paper]](https://arxiv.org/abs/2609.34972) [[Code]](https://github.com/declare-lab/delta-Vision) [[Model]](https://huggingface.co/huaXiaKyrie/delta-Vision-Embedding-Adapter) [[Dataset]](https://huggingface.co/datasets/huaXiaKyrie/pixmo-ama-train)
+  [[Paper]](https://arxiv.org/abs/2609.34972) [[Code]](https://github.com/declare-lab/delta-Vision)
 - **δ-mem: Efficient Online Memory for Large Language Models**  
   **Jingdi Lei**, Di Zhang, Junxian Li, Weida Wang, Kaixuan Fan, Xiang Liu, Qihan Liu, Xiaoteng Ma, Baian Chen, Soujanya Poria  
   ***NeurIPS 2026***  
-  [[Paper]](https://arxiv.org/abs/2605.12357) [[Code]](https://github.com/declare-lab/delta-Mem) [[Model]](https://huggingface.co/declare-lab/delta-mem_qwen3_4b-instruct)
+  [[Paper]](https://arxiv.org/abs/2605.12357) [[Code]](https://github.com/declare-lab/delta-Mem)
 - **Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics**  
   **Jingdi Lei**, Di Zhang, Soujanya Poria  
   ***NeurIPS 2026 (Spotlight)***  
@@ -46,7 +46,7 @@ If you are interest in collaborating (or just chatting) with me, feel free to em
 - **OffTopicEval: When Large Language Models Enter the Wrong Chat, Almost Always!**  
   **Jingdi Lei**, Varun Gumma, Rishabh Bhardwaj, Seok Min Lim, Chuan Li, Amir Zadeh, Soujanya Poria  
   ***ICLR 2026***  
-  [[Paper]](https://arxiv.org/abs/2509.26495) [[Code]](https://github.com/declare-lab/OffTopicEval) [[Dataset]](https://huggingface.co/datasets/declare-lab/OffTopicEval) [[OpenReview]](https://openreview.net/forum?id=EcIyiJrajc)
+  [[Paper]](https://arxiv.org/abs/2509.26495) [[Code]](https://github.com/declare-lab/OffTopicEval) [[OpenReview]](https://openreview.net/forum?id=EcIyiJrajc)
 - **Critic-V: VLM Critics Help Catch VLM Errors in Multimodal Reasoning**  
   Di Zhang\*, **Jingdi Lei**\*, Junxian Li\*, Xunzhi Wang\*, Yujie Liu, Zonglin Yang, Jiatong Li, Weida Wang, Suorong Yang, Jianbo Wu, Peng Ye, Wanli Ouyang, Dongzhan Zhou  
   ***CVPR 2025***  
@@ -58,7 +58,7 @@ If you are interest in collaborating (or just chatting) with me, feel free to em
 - **ChemVLM: Exploring the Power of Multimodal Large Language Models in Chemistry Area**  
   Junxian Li\*, Di Zhang\*, Xunzhi Wang\*, Zeying Hao\*, **Jingdi Lei**, Qian Tan, Cai Zhou, Wei Liu, Yaotian Yang, Xinrui Xiong, Weiyun Wang, Zhe Chen, Wenhai Wang, Wei Li, Mao Su, Shufei Zhang, Wanli Ouyang, Yuqiang Li, Dongzhan Zhou  
   ***AAAI 2025***  
-  [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32020) [[arXiv]](https://arxiv.org/abs/2408.07246) [[Code]](https://github.com/AI4Chem/ChemVlm) [[Model]](https://huggingface.co/AI4Chem/ChemVLM-26B)
+  [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/32020) [[arXiv]](https://arxiv.org/abs/2408.07246) [[Code]](https://github.com/AI4Chem/ChemVlm)
 - **MolReFlect: Towards In-Context Fine-grained Alignments between Molecules and Texts**  
   Jiatong Li, Yunqing Liu, Wei Liu, **Jingdi Lei**, Di Zhang, Wenqi Fan, Dongzhan Zhou, Yuqiang Li, Qing Li  
   ***IEEE Transactions on Knowledge and Data Engineering, 2026***  
@@ -66,7 +66,7 @@ If you are interest in collaborating (or just chatting) with me, feel free to em
 - **Control-R: Towards Controllable Test-Time Scaling**  
   Di Zhang, Weida Wang, Junxian Li, Xunzhi Wang, Jiatong Li, Jianbo Wu, **Jingdi Lei**, Haonan He, Peng Ye, Shufei Zhang, Wanli Ouyang, Yuqiang Li, Dongzhan Zhou  
   **Preprint, 2025**  
-  [[Paper]](https://arxiv.org/abs/2506.00189) [[Model]](https://huggingface.co/di-zhang-fdu/Control-R-32B)
+  [[Paper]](https://arxiv.org/abs/2506.00189)
 - **Capturing Momentum: Tennis Match Analysis Using Machine Learning and Time Series Theory**  
   **Jingdi Lei**, Tianqi Kang, Yuluan Cao, Shiwei Ren  
   **Preprint, 2024**  
